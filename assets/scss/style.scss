@@ -1,0 +1,187 @@
+@import './normalize',
+        './global';
+
+body {
+    background: white;
+    color: black;
+    font-weight: 500;
+    font-family: $font-satoshi;
+
+}
+
+button, input, textarea, li, div {
+    font-family: $font-satoshi;
+    font-weight: 500;
+}
+
+.container {}
+
+.btn {
+    &-yellow {
+        background: #f90;
+        height: 50px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        font-weight: 700;
+        font-size: 15px;
+        text-transform: uppercase;
+        color: #fff;
+        padding: 0 20px;
+        border-radius: 50px;
+        transition: .2s ease-in-out all;
+        border: 1px solid #f90;
+        cursor: pointer;
+
+        &:hover {
+            background: transparent;
+            color: #f90;
+        }
+
+        &.disabled {
+            background: #f2f1f1;
+            color: #B2B2B2;
+            border-color: transparent;
+            pointer-events: none;
+        }
+
+        &__outline {
+            font-weight: 700;
+            font-size: 15px;
+            text-transform: uppercase;
+            color: #f90;
+            background: transparent;
+            border: 1px solid #f90;
+            border-radius: 555px;
+            height: 50px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 0 20px;
+            transition: .2s ease-in-out all;
+            cursor: pointer;
+
+            &:hover {
+                background: #f90;
+                color: white;
+            }
+        }
+    }
+    &-red {
+        &__outline {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 7px;
+            width: 100%;
+            font-weight: 700;
+            font-size: 15px;
+            color: #9d6b6b;
+            background: #e8d9d9;
+            border: 1px solid #decdcd;
+            border-radius: 14px;
+            width: 239px;
+            height: 48px;
+            padding: 0 10px;
+            transition: .2s ease-in-out all;
+            cursor: pointer;
+
+            img {
+                transition: .2s ease-in-out all;
+            }
+
+            &:hover {
+                background: #9d6b6b;
+                border-color: #9d6b6b;
+                color: #fff;
+
+                img {
+                    filter: brightness(0) invert(1)
+                }
+            }
+        }
+    }
+}
+
+.alert {
+    &-red {
+        padding: 2px 13px 3px;
+        border-radius: 100px;
+        background: #ffccd3;
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        font-weight: 700;
+        font-size: 15px;
+        color: #fb2c36;
+    }
+}
+
+.form-range {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+
+    &__val {
+        font-weight: 700;
+        font-size: 15px;
+        flex-shrink: 0;
+    }
+
+    &__inp {
+        position: relative;
+        z-index: 1;
+        width: 100%;
+        height: 13px;
+        display: flex;
+        align-items: center;
+
+        &::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 100%;
+            height: 5px;
+            z-index: -1;
+            background: #c5c2cc;
+            border-radius: 10px;
+        }
+
+        input {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 2;
+            opacity: 0;
+            cursor: pointer;
+        }
+
+        .line {
+            position: relative;
+            height: 5px;
+            width: 30%;
+            border-radius: 10px;
+            background: #f90;
+
+            span {
+                width: 13px;
+                height: 13px;
+                border-radius: 50%;
+                background: #f90;
+                position: absolute;
+                right: 0;
+                top: 50%;
+                transform: translate(50%, -50%);
+            }
+        }
+    }
+}
+
+@import './layouts/index';

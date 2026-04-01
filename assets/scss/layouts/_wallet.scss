@@ -1,0 +1,217 @@
+.wallet {
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    .back-btn {
+        position: absolute;
+        z-index: 2;
+        left: 60px;
+        top: 208px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        font-size: 15px;
+        color: #96959d;
+        transition: .2s ease-in-out all;
+
+        svg path {
+            transition: .2s ease-in-out all;
+        }
+
+        &:hover {
+            color: black;
+
+            svg path {
+                fill: #000;
+            }
+        }
+    }
+
+    &-container {
+        max-width: 825px;
+        width: 100%;
+        margin: 0 auto;
+        transform: translateY(-17px);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    &-logo {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 14px;
+        margin-bottom: 10px;
+
+        img {
+            flex-shrink: 0;
+            object-fit: contain;
+        }
+
+        span {
+            font-family: $font-elza;
+            font-weight: 700;
+            font-size: 42px;
+            text-transform: uppercase;
+        }
+    }
+
+    &-text {
+        font-weight: 700;
+        font-size: 15px;
+        color: #96959d;
+        margin-bottom: 50px;
+        text-align: center;
+    }
+
+    .form {
+        &-group {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 15px;
+            margin-bottom: 70px;
+            width: 100%;
+        }
+
+        &-inp {
+            position: relative;
+            z-index: 1;
+            height: 38px;
+            display: flex;
+            align-items: center;
+            padding: 0 15px;
+
+            span {
+                font-size: 15px;
+                color: #96959d;
+            }
+
+            input {
+                position: absolute;
+                top: 0;
+                left: 0;
+                height: 100%;
+                width: 100%;
+                z-index: 1;
+                border: 1px solid #e7e7ef;
+                border-radius: 38px;
+                font-size: 15px;
+                color: #000;
+                padding: 0 15px 0 40px;
+                
+                &:focus, &:hover {
+                    border-color: #9c9c9c;
+                }
+            }
+        }
+    }
+
+    .btn-yellow {
+        width: 100%;
+    }
+
+    &-alert {
+        background: #fffbeb;
+        border: 1px solid #fee685;
+        border-radius: 20px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 24px 103px;
+        text-align: center;
+        gap: 5px;
+        margin-bottom: 61px;
+
+        h3 {
+            font-family: $font-elza;
+            font-weight: 700;
+            font-size: 24px;
+            text-transform: uppercase;
+            color: #973c00;
+        }
+
+        p {
+            font-weight: 700;
+            font-size: 15px;
+            color: #bb4d00;
+        }
+    }
+
+    .copy-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        font-weight: 700;
+        font-size: 15px;
+        color: #96959d;
+        margin-bottom: 25px;
+        transition: .2s ease-in-out all;
+
+        svg path {
+            transition: .2s ease-in-out all;
+        }
+
+        &:hover {
+            color: #000;
+
+            svg path {
+                fill: #000;
+            }
+        }
+    }
+
+    &-create {
+        .wallet {
+            &-logo {
+                gap: 23px;
+            }
+
+            &-text {
+                margin-bottom: 26px;
+            }
+        }
+        
+        &__2 {
+            .wallet {
+                &-logo {
+                    gap: 42px;
+                }
+
+                &-text {
+                    margin-bottom: 50px;
+                }
+            }
+    
+            .form-group {
+                margin-bottom: 25px;
+            }
+        }
+
+        &__3 {
+            .wallet {
+                &-logo {
+                    gap: 31px;
+                }
+
+                &-text {
+                    margin-bottom: 50px;
+                }
+            }
+
+            .form-group {
+                width: 125px;
+                grid-template-columns: repeat(1, 1fr);
+                margin-bottom: 70px;
+            }
+        }
+    }
+}
