@@ -167,6 +167,14 @@
                 fill: #000;
             }
         }
+
+        &.active {
+            color: #FF9900;
+
+            svg path {
+                fill: #FF9900;
+            }
+        }
     }
 
     &-create {

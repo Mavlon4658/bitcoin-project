@@ -1,0 +1,22 @@
+.market {
+    &-title {
+        font-family: $font-elza;
+        font-weight: 700;
+        font-size: 36px;
+        margin-bottom: 25px;
+    }
+
+    &-table {
+        background: #f0f0f5;
+        border-radius: 20px;
+        overflow: hidden;
+        width: 100%;
+
+        thead {
+            td {
+                font-size: 15px;
+                
+            }
+        }
+    }
+}

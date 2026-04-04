@@ -6,7 +6,12 @@ body {
     color: black;
     font-weight: 500;
     font-family: $font-satoshi;
-
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    
+    &.loaded {
+        opacity: 1;
+    }
 }
 
 button, input, textarea, li, div {
@@ -33,10 +38,15 @@ button, input, textarea, li, div {
         transition: .2s ease-in-out all;
         border: 1px solid #f90;
         cursor: pointer;
-
+        
         &:hover {
-            background: transparent;
-            color: #f90;
+            background: rgb(255, 166, 32);
+            // background: transparent;
+            // color: #f90;
+        }
+
+        &:active {
+            background: #E98C00;
         }
 
         &.disabled {
@@ -64,8 +74,13 @@ button, input, textarea, li, div {
             cursor: pointer;
 
             &:hover {
-                background: #f90;
-                color: white;
+                background: #fff3c5;
+                // background: #f90;
+                // color: white;
+            }
+            
+            &:active {
+                background: #ffeda3;
             }
         }
     }

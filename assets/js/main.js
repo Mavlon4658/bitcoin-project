@@ -16,6 +16,27 @@ if (phoneInp.length) {
     });
 }
 
+window.addEventListener("load", () => {
+    document.body.classList.add("loaded");
+});
+
+const copyBtn = document.querySelector('.copy-btn');
+
+if (copyBtn) {
+    const copyText = copyBtn.querySelector('span');
+    const defaultText = copyText.textContent;
+    
+    copyBtn.addEventListener('click', () => {
+        copyBtn.classList.add('active');
+        copyText.textContent = 'Copied to clipboard';
+    
+        setTimeout(() => {
+            copyBtn.classList.remove('active');
+            copyText.textContent = defaultText;
+        }, 3000);
+    });
+}
+
 document.querySelectorAll('.form-range').forEach(rangeBox => {
     const input = rangeBox.querySelector('input[type="range"]');
     const line = rangeBox.querySelector('.line');
@@ -40,3 +61,21 @@ document.querySelectorAll('.form-range').forEach(rangeBox => {
 
     updateRange();
 });
+
+const walletInputs = document.querySelectorAll('.wallet-create__3 .form-inp input');
+const walletButton = document.querySelector('.wallet-create__3 .btn-yellow');
+
+if (walletInputs.length) {
+    function checkWalletInputs(){
+    
+        const allFilled = [...walletInputs].every(input => input.value.trim() !== '');
+    
+        walletButton.classList.toggle('disabled', !allFilled);
+    }
+    
+    walletInputs.forEach(input => {
+        input.addEventListener('input', checkWalletInputs);
+    });
+    
+    checkWalletInputs();
+}

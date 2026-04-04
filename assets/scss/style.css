@@ -79,6 +79,11 @@ body {
   color: black;
   font-weight: 500;
   font-family: "Satoshi", sans-serif;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+body.loaded {
+  opacity: 1;
 }
 
 button, input, textarea, li, div {
@@ -104,8 +109,10 @@ button, input, textarea, li, div {
   cursor: pointer;
 }
 .btn-yellow:hover {
-  background: transparent;
-  color: #f90;
+  background: rgb(255, 166, 32);
+}
+.btn-yellow:active {
+  background: #E98C00;
 }
 .btn-yellow.disabled {
   background: #f2f1f1;
@@ -131,8 +138,10 @@ button, input, textarea, li, div {
   cursor: pointer;
 }
 .btn-yellow__outline:hover {
-  background: #f90;
-  color: white;
+  background: #fff3c5;
+}
+.btn-yellow__outline:active {
+  background: #ffeda3;
 }
 .btn-red__outline {
   display: flex;
@@ -441,6 +450,12 @@ button, input, textarea, li, div {
 .wallet .copy-btn:hover svg path {
   fill: #000;
 }
+.wallet .copy-btn.active {
+  color: #FF9900;
+}
+.wallet .copy-btn.active svg path {
+  fill: #FF9900;
+}
 .wallet-create .wallet-logo {
   gap: 23px;
 }
@@ -606,7 +621,7 @@ button, input, textarea, li, div {
   background: transparent;
 }
 .home .asset-table tbody tr:hover {
-  background: #DAD9E0;
+  background: #fff;
 }
 .home .asset-table .name {
   display: flex;
@@ -729,6 +744,178 @@ button, input, textarea, li, div {
 .home-foot__right button.selected {
   background: #000;
   color: #fff;
+}
+
+.market-title {
+  font-family: "Elza Condenced", sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  margin-bottom: 25px;
+}
+.market-table {
+  background: #f0f0f5;
+  border-radius: 20px;
+  overflow: hidden;
+  width: 100%;
+}
+.market-table thead td {
+  font-size: 15px;
+}
+
+.deposit-modal {
+  position: fixed;
+  z-index: 5;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+.deposit-modal__bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  background: rgba(0, 0, 0, 0.8);
+}
+.deposit-modal__close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  z-index: 2;
+  display: flex;
+}
+.deposit-modal__content {
+  position: relative;
+  z-index: 2;
+  max-width: 471px;
+  width: 100%;
+  background: #F3F3F6;
+  padding: 20px 15px 0;
+  border-radius: 15px;
+  overflow: hidden;
+}
+.deposit-modal__content h2 {
+  font-family: "Elza Condenced", sans-serif;
+  font-weight: 700;
+  font-size: 34px;
+  color: #000;
+  margin-bottom: 4px;
+}
+.deposit-modal__content p {
+  font-size: 13px;
+  color: #96959d;
+}
+.deposit-modal__content .form-search {
+  position: relative;
+  z-index: 1;
+  margin: 17px 0 20px;
+  width: 100%;
+}
+.deposit-modal__content .form-search svg {
+  position: absolute;
+  left: 12px;
+  top: 2px;
+  z-index: -1;
+}
+.deposit-modal__content .form-search input {
+  width: 100%;
+  padding: 0 15px 11px 48px;
+  font-size: 13px;
+  color: #000;
+  border-bottom: 1px solid #C8C5CE;
+  transition: 0.2s ease-in-out all;
+}
+.deposit-modal__content .form-search input::-moz-placeholder {
+  color: #96959d;
+}
+.deposit-modal__content .form-search input::placeholder {
+  color: #96959d;
+}
+.deposit-modal__content .form-search input:hover, .deposit-modal__content .form-search input:focus {
+  border-color: #9c9c9c;
+}
+.deposit-modal__content .form-search svg path {
+  transition: 0.2s ease-in-out all;
+}
+.deposit-modal__content .form-search input:hover ~ svg path,
+.deposit-modal__content .form-search input:focus ~ svg path {
+  stroke: #9c9c9c;
+}
+.deposit-modal__content .crypto-list {
+  width: calc(100% + 12px);
+  max-height: 430px;
+  overflow-y: scroll;
+  padding: 0 7px 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.deposit-modal__content .crypto-list::-webkit-scrollbar {
+  width: 5px;
+  background: transparent;
+}
+.deposit-modal__content .crypto-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+.deposit-modal__content .crypto-list::-webkit-scrollbar-thumb {
+  background: #79797b;
+  border-radius: 5px;
+}
+.deposit-modal__content .crypto-list__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 15px 5px 12px;
+  border-radius: 9px;
+  background: transparent;
+  cursor: pointer;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+  transition: 0.2s ease-in-out all;
+}
+.deposit-modal__content .crypto-list__item-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.deposit-modal__content .crypto-list__item-left .main-img {
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.deposit-modal__content .crypto-list__item-name {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1px;
+  font-weight: 700;
+  font-size: 11px;
+  color: #96959d;
+}
+.deposit-modal__content .crypto-list__item-name b {
+  font-size: 13px;
+  color: #000;
+}
+.deposit-modal__content .crypto-list__item span {
+  font-weight: 700;
+  font-size: 11px;
+  color: #96959d;
+  opacity: 0;
+  transition: 0.2s ease-in-out all;
+}
+.deposit-modal__content .crypto-list__item:hover {
+  background: #fff;
+}
+.deposit-modal__content .crypto-list__item:hover span {
+  opacity: 1;
 }
 
 .main {
