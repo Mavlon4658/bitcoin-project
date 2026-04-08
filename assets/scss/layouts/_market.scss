@@ -11,12 +11,99 @@
         border-radius: 20px;
         overflow: hidden;
         width: 100%;
+        border-collapse: collapse;
 
         thead {
+            border-color: collapse;
+            
             td {
                 font-size: 15px;
-                
+                padding: 14px 20px;
+                border-bottom: 1px solid #C8C5CE;
             }
+        }
+
+        tbody {
+
+            tr {
+                transition: .2s ease-in-out all;
+                
+                &:first-child {
+                    height: 5px;
+                }
+
+                &:last-child {
+                    height: 15px;
+                }
+
+                &:not(:first-child):not(:last-child):hover {
+                    background: #fff;
+                }
+            }
+
+            td {
+                padding: 5px 20px;
+                font-weight: 500;
+                font-size: 14px;
+            }
+
+            .name {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+
+                img {
+                    width: 35px;
+                    height: 35px;
+                    border-radius: 50%;
+                    object-fit: cover;
+                    flex-shrink: 0;
+                }
+
+                h3 {
+                    font-weight: 700;
+                    font-size: 14px;
+                    width: 100%;
+                    display: -webkit-box;
+                    -webkit-line-clamp: 1;
+                    -webkit-box-orient: vertical;  
+                    overflow: hidden;
+                }
+
+                p {
+                    font-weight: 700;
+                    font-size: 11px;
+                    color: #96959d;
+                }
+            }
+        }
+
+        td {
+            &:not(:nth-child(2)) {
+                white-space: nowrap;
+            }
+
+            &:nth-child(2) {
+                width: 100%;
+            }
+
+            &:last-child {
+                padding-right: 30px;
+            }
+
+            &:nth-child(4),
+            &:nth-child(5),
+            &:nth-child(6) {
+                text-align: right;
+            }
+        }
+
+        .text-red {
+            color: #FB2C36;
+        }
+
+        .text-yellow {
+            color: #00C950;
         }
     }
 }

@@ -79,3 +79,60 @@ if (walletInputs.length) {
     
     checkWalletInputs();
 }
+
+
+const textCopyBtn = document.querySelector('.deposit-modal .qr-block__text button');
+const copiedAlertModal = document.querySelector('.copied-alert');
+
+if (textCopyBtn) {
+    textCopyBtn.onclick = () => {
+        textCopyBtn.classList.add('active');
+        setTimeout(() => {
+            textCopyBtn.classList.remove('active')
+        }, 1000);
+        copiedAlertModal.classList.add('active');
+        setTimeout(() => {
+            copiedAlertModal.classList.remove('active');
+        }, 2000);
+    }
+}
+
+const depositBtn = document.querySelector('.deposit-btn');
+const assetModal = document.querySelector('.asset-modal');
+const assetModalBg = document.querySelector('.asset-modal__bg');
+const assetModalCloseBtn = document.querySelector('.asset-modal__close');
+
+if (depositBtn) {
+    depositBtn.onclick = () => {
+        assetModal.classList.add('active');
+    }
+
+    assetModalBg.onclick = () => {
+        assetModal.classList.remove('active');
+    }
+    
+    assetModalCloseBtn.onclick = () => {
+        assetModal.classList.remove('active');
+    }
+}
+
+const depositModal = document.querySelector('.deposit-modal');
+const depositModalOpenBtns = document.querySelectorAll('.asset-modal .crypto-list__item');
+const depositModalBg = document.querySelector('.deposit-modal__bg');
+const depositModalCloseBtn = document.querySelector('.deposit-modal__close');
+
+if (depositModal) {
+    depositModalOpenBtns.forEach(btn => {
+        btn.onclick = () => {
+            depositModal.classList.add('active');
+            assetModal.classList.remove('active');
+        }
+    })
+    depositModalBg.onclick = () => {
+        depositModal.classList.remove('active');
+    }
+    
+    depositModalCloseBtn.onclick = () => {
+        depositModal.classList.remove('active');
+    }
+}

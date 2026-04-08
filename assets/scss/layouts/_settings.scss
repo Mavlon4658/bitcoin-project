@@ -1,0 +1,45 @@
+.settings {
+    padding-top: 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+    &-content {
+        width: 100%;
+
+        &__title {
+            font-weight: 700;
+            font-size: 14px;
+            text-transform: uppercase;
+            color: #96959d;
+            margin-bottom: 25px;
+        }
+
+        &__list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+
+            &-item {
+                width: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                background: #f0f0f5;
+                border-radius: 20px;
+                padding: 16px 20px 16px 25px;
+                min-height: 74px;
+
+                h3 {
+                    font-weight: 700;
+                    font-size: 20px;
+                }
+
+                p {
+                    font-size: 16px;
+                    text-align: right;
+                }
+            }
+        }
+    }
+}

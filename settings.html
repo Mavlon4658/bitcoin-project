@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- Fonts -->
+    <link rel="stylesheet" href="./assets/fonts/satoshi/stylesheet.css">
+    <!-- Link Swiper's CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- Syle CSS -->
+    <link rel="stylesheet" href="./assets/scss/style.css">
+</head>
+<body>
+    
+    <div class="wrapper">
+
+        <section class="main">
+            <div class="main-left">
+                <div class="main-left__head">
+                    <a href="./home.html" class="logo">
+                        <img src="./assets/images/bitcoin-logo.svg" alt="">
+                        <img src="./assets/images/logo.svg" alt="">
+                    </a>
+                    <ul class="main-nav">
+                        <li>
+                            <a href="./home.html">
+                                <span class="icon">
+                                    <img src="./assets/images/nav-link-icon-1.svg" alt="">
+                                    <img src="./assets/images/nav-link-icon-active-1.svg" alt="">
+                                </span>
+                                <span>Home</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="./markets.html">
+                                <span class="icon">
+                                    <img src="./assets/images/nav-link-icon-2.svg" alt="">
+                                    <img src="./assets/images/nav-link-icon-active-2.svg" alt="">
+                                </span>
+                                <span>Markets</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="./transactions.html">
+                                <span class="icon">
+                                    <img src="./assets/images/nav-link-icon-3.svg" alt="">
+                                    <img src="./assets/images/nav-link-icon-active-3.svg" alt="">
+                                </span>
+                                <span>Transactions</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="./report.html">
+                                <span class="icon">
+                                    <img src="./assets/images/nav-link-icon-4.svg" alt="">
+                                    <img src="./assets/images/nav-link-icon-active-4.svg" alt="">
+                                </span>
+                                <span>Tax Report</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <a href="/" class="btn-red__outline">
+                    <img src="./assets/images/logout-icon.svg" alt="">
+                    <span>Log out</span>
+                </a>
+            </div>
+            <div class="main-head flex-column">
+                <a href="/home.html" class="back-link">
+                    <svg width="6" height="10" viewBox="0 0 6 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M2.01622 5.00211L5.83692 1.26098C5.94213 1.15821 6 1.02081 6 0.87431C6 0.727725 5.94213 0.590408 5.83692 0.487481L5.50213 0.159838C5.39709 0.0567489 5.25668 9.19108e-07 5.10706 8.92946e-07C4.95743 8.66785e-07 4.81719 0.0567488 4.71207 0.159838L0.162913 4.61398C0.0573775 4.71724 -0.000413792 4.8552 1.35002e-06 5.00187C-0.000413843 5.14919 0.0572944 5.28699 0.162913 5.39033L4.70783 9.84016C4.81295 9.94325 4.9532 10 5.1029 10C5.25253 10 5.39277 9.94325 5.49798 9.84016L5.83269 9.51252C6.05048 9.29927 6.05048 8.95211 5.83269 8.73894L2.01622 5.00211Z" fill="black" />
+                    </svg>
+                    <span>Go back</span>
+                </a>
+                <h3>SETTINGS</h3>
+                <p>Manage your account and preferences</p>
+            </div>
+            <div class="main-content">
+
+                <!-- Settings -->
+                <section class="settings">
+                    <div class="settings-content">
+                        <div class="settings-content__title">GENERAL</div>
+                        <div class="settings-content__list">
+                            <div class="settings-content__list-item">
+                                <h3>Currency</h3>
+                                <select name="" id="" class="form-select">
+                                    <option value="USD - US Dollar 🇺🇸" selected>USD - US Dollar 🇺🇸</option>
+                                    <option value="USD - US Dollar 🇺🇸">USD - US Dollar 🇺🇸</option>
+                                    <option value="USD - US Dollar 🇺🇸">USD - US Dollar 🇺🇸</option>
+                                    <option value="USD - US Dollar 🇺🇸">USD - US Dollar 🇺🇸</option>
+                                </select>
+                            </div>
+                            <div class="settings-content__list-item">
+                                <h3>Hide Balances</h3>
+                                <div class="form-ratio">
+                                    <input type="checkbox" name="" id="">
+                                    <span class="false-text">Disabled</span>
+                                    <span class="true-text">Enabled</span>
+                                    <div class="icon"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="settings-content">
+                        <div class="settings-content__title">Security & PRIVACY</div>
+                        <div class="settings-content__list">
+                            <div class="settings-content__list-item">
+                                <h3>Show low value tikens</h3>
+                                <div class="form-ratio">
+                                    <input type="checkbox" name="" checked id="">
+                                    <span class="false-text">Disabled</span>
+                                    <span class="true-text">Enabled</span>
+                                    <div class="icon"></div>
+                                </div>
+                            </div>
+                            <div class="settings-content__list-item">
+                                <h3>User ID</h3>
+                                <p>user-live-4d0e2818-debd-4c31-8afd-814fc0ad7d70</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="settings-content">
+                        <div class="settings-content__title">TAX & NETWORK</div>
+                        <div class="settings-content__list">
+                            <div class="settings-content__list-item">
+                                <h3>Tax Calculation Method</h3>
+                                <select class="form-select">
+                                    <option value="FIFO" selected>FIFO</option>
+                                    <option value="LIFO">LIFO</option>
+                                    <option value="HIFO">HIFO</option>
+                                </select>
+                                
+                            </div>
+                            <div class="settings-content__list-item">
+                                <h3>Default Network Fee</h3>
+                                <select class="form-select">
+                                    <option value="Standard" selected>Standard</option>
+                                    <option value="Fast (High fee)">Fast (High fee)</option>
+                                    <option value="Eco (Show)">Eco (Show)</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- Settings end -->
+
+            </div>
+        </section>
+
+    </div>
+
+    <!-- iMask JS -->
+    <script src="./assets/js/iMask.js"></script>
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- JS file -->
+    <script src="./assets/js/main.js"></script>
+
+</body>
+</html>

@@ -199,4 +199,111 @@ button, input, textarea, li, div {
     }
 }
 
+.copied-alert {
+    position: fixed;
+    bottom: 35px;
+    right: 35px;
+    background: #000;
+    z-index: 6;
+    font-size: 15px;
+    color: #e5e5e5;
+    border: 1px solid #c8c5ce;
+    border-radius: 15px;
+    padding: 26px;
+    width: 359px;
+    display: none;
+
+    &.active {
+        display: block;
+    }
+}
+
+.form {
+    &-select {
+        appearance: none;
+        -moz-appearance: none;
+        -webkit-appearance: none;
+        -ms-appearance: none;
+        background: white;
+        padding: 10px 50px 10px 20px;
+        border-radius: 42px;
+        font-weight: 700;
+        font-size: 16px;
+        color: #000;
+        background-image: url('../images/select-icon.svg');
+        background-repeat: no-repeat;
+        background-position: calc(100% - 20px) center;
+    }
+
+    &-ratio {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        position: relative;
+        z-index: 1;
+
+        span {
+            font-size: 16px;
+            
+            &.true-text {
+                display: none;
+            }
+        }
+
+        .icon {
+            background: #fff;
+            border-radius: 30px;
+            width: 45px;
+            height: 27px;
+            position: relative;
+            z-index: 1;
+            flex-shrink: 0;
+            cursor: pointer;
+            transition: .2s ease-in-out all;
+            
+            &::before {
+                content: "";
+                position: absolute;
+                left: 2px;
+                top: 2px;
+                border-radius: 30px;
+                width: 23px;
+                height: 23px;
+                background: #525252;
+                transition: .2s ease-in-out all;
+            }
+        }
+
+        input {
+            position: absolute;
+            z-index: 2;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            border-radius: 345px;
+            width: 45px;
+            height: 27px;
+            background: red;
+            color: red;
+            cursor: pointer;
+            user-select: none;
+            appearance: none;
+            opacity: 0;
+        }
+
+        input:checked ~ span {
+            display: none;
+
+            &.true-text {
+                display: block;
+            }
+        }
+
+        input:checked ~ .icon::before {
+            background: #ff9500;
+            left: 20px;
+        }
+    }
+}
+
 @import './layouts/index';

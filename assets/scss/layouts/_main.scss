@@ -107,8 +107,28 @@
         display: flex;
         align-items: center;
         justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 4px;
         padding: 40px 40px 15px;
         background: #fff;
+
+        &.flex-column {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 0;
+
+            h3 {
+                margin: 20px 0 10px;
+            }
+        }
+
+        .back-link {
+            font-size: 15px;
+            color: #000;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
 
         h3 {
             font-family: $font-elza;
@@ -116,7 +136,7 @@
             font-size: 42px;
         }
 
-        a {
+        .settings-link {
             display: flex;
             align-items: center;
             gap: 13px;
@@ -142,6 +162,42 @@
 
                 .icon {
                     background: #000;
+                }
+            }
+        }
+
+        &__bottom {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: -5px;
+        }
+
+        p {
+            font-weight: 700;
+            font-size: 15px;
+            color: #96959d;
+        }
+
+        ul {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+
+            a, button {
+                background: #c5c2cc;
+                border-radius: 32px;
+                padding: 6px 10px 7px;
+                font-weight: 700;
+                font-size: 14px;
+                text-transform: uppercase;
+                color: #fff;
+                transition: .2s ease-in-out all;
+
+                &:hover, &.active {
+                    background: #e2e0e5;
+                    color: #7F7F7F;
                 }
             }
         }
