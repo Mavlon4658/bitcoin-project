@@ -17,7 +17,48 @@ if (phoneInp.length) {
 }
 
 window.addEventListener("load", () => {
-    document.body.classList.add("loaded");
+    // document.body.classList.add("loaded");
+});
+
+barba.init({
+    transitions: [
+        {
+            name: 'fade',
+
+            leave(data) {
+                return new Promise(resolve => {
+                    data.current.container.style.opacity = 1;
+
+                    const fade = () => {
+                        data.current.container.style.opacity -= 0.05;
+                        if (data.current.container.style.opacity <= 0) {
+                            resolve();
+                        } else {
+                            requestAnimationFrame(fade);
+                        }
+                    };
+
+                    fade();
+                });
+            },
+
+            enter(data) {
+                data.next.container.style.opacity = 0;
+
+                let opacity = 0;
+                const fadeIn = () => {
+                    opacity += 0.05;
+                    data.next.container.style.opacity = opacity;
+
+                    if (opacity < 1) {
+                        requestAnimationFrame(fadeIn);
+                    }
+                };
+
+                fadeIn();
+            }
+        }
+    ]
 });
 
 const copyBtn = document.querySelector('.copy-btn');
@@ -25,11 +66,11 @@ const copyBtn = document.querySelector('.copy-btn');
 if (copyBtn) {
     const copyText = copyBtn.querySelector('span');
     const defaultText = copyText.textContent;
-    
+
     copyBtn.addEventListener('click', () => {
         copyBtn.classList.add('active');
         copyText.textContent = 'Copied to clipboard';
-    
+
         setTimeout(() => {
             copyBtn.classList.remove('active');
             copyText.textContent = defaultText;
@@ -66,17 +107,17 @@ const walletInputs = document.querySelectorAll('.wallet-create__3 .form-inp inpu
 const walletButton = document.querySelector('.wallet-create__3 .btn-yellow');
 
 if (walletInputs.length) {
-    function checkWalletInputs(){
-    
+    function checkWalletInputs() {
+
         const allFilled = [...walletInputs].every(input => input.value.trim() !== '');
-    
+
         walletButton.classList.toggle('disabled', !allFilled);
     }
-    
+
     walletInputs.forEach(input => {
         input.addEventListener('input', checkWalletInputs);
     });
-    
+
     checkWalletInputs();
 }
 
@@ -110,7 +151,7 @@ if (depositBtn) {
     assetModalBg.onclick = () => {
         assetModal.classList.remove('active');
     }
-    
+
     assetModalCloseBtn.onclick = () => {
         assetModal.classList.remove('active');
     }
@@ -131,7 +172,7 @@ if (depositModal) {
     depositModalBg.onclick = () => {
         depositModal.classList.remove('active');
     }
-    
+
     depositModalCloseBtn.onclick = () => {
         depositModal.classList.remove('active');
     }

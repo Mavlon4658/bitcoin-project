@@ -79,11 +79,6 @@ body {
   color: black;
   font-weight: 500;
   font-family: "Satoshi", sans-serif;
-  opacity: 0;
-  transition: opacity 0.2s ease;
-}
-body.loaded {
-  opacity: 1;
 }
 
 button, input, textarea, li, div {

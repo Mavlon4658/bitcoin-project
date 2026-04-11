@@ -6,12 +6,12 @@ body {
     color: black;
     font-weight: 500;
     font-family: $font-satoshi;
-    opacity: 0;
-    transition: opacity 0.2s ease;
+    // opacity: 0;
+    // transition: opacity 0.2s ease;
     
-    &.loaded {
-        opacity: 1;
-    }
+    // &.loaded {
+    //     opacity: 1;
+    // }
 }
 
 button, input, textarea, li, div {
