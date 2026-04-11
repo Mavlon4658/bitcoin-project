@@ -20,47 +20,6 @@ window.addEventListener("load", () => {
     // document.body.classList.add("loaded");
 });
 
-barba.init({
-    transitions: [
-        {
-            name: 'fade',
-
-            leave(data) {
-                return new Promise(resolve => {
-                    data.current.container.style.opacity = 1;
-
-                    const fade = () => {
-                        data.current.container.style.opacity -= 0.1;
-                        if (data.current.container.style.opacity <= 0) {
-                            resolve();
-                        } else {
-                            requestAnimationFrame(fade);
-                        }
-                    };
-
-                    fade();
-                });
-            },
-
-            enter(data) {
-                data.next.container.style.opacity = 0;
-
-                let opacity = 0;
-                const fadeIn = () => {
-                    opacity += 0.1;
-                    data.next.container.style.opacity = opacity;
-
-                    if (opacity < 1) {
-                        requestAnimationFrame(fadeIn);
-                    }
-                };
-
-                fadeIn();
-            }
-        }
-    ]
-});
-
 const copyBtn = document.querySelector('.copy-btn');
 
 if (copyBtn) {
@@ -250,3 +209,44 @@ if (textLists.length) {
         })
     }
 }
+
+barba.init({
+    transitions: [
+        {
+            name: 'fade',
+
+            leave(data) {
+                return new Promise(resolve => {
+                    data.current.container.style.opacity = 1;
+
+                    const fade = () => {
+                        data.current.container.style.opacity -= 0.1;
+                        if (data.current.container.style.opacity <= 0) {
+                            resolve();
+                        } else {
+                            requestAnimationFrame(fade);
+                        }
+                    };
+
+                    fade();
+                });
+            },
+
+            enter(data) {
+                data.next.container.style.opacity = 0;
+
+                let opacity = 0;
+                const fadeIn = () => {
+                    opacity += 0.1;
+                    data.next.container.style.opacity = opacity;
+
+                    if (opacity < 1) {
+                        requestAnimationFrame(fadeIn);
+                    }
+                };
+
+                fadeIn();
+            }
+        }
+    ]
+});
