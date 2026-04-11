@@ -30,7 +30,7 @@ barba.init({
                     data.current.container.style.opacity = 1;
 
                     const fade = () => {
-                        data.current.container.style.opacity -= 0.05;
+                        data.current.container.style.opacity -= 0.1;
                         if (data.current.container.style.opacity <= 0) {
                             resolve();
                         } else {
@@ -47,7 +47,7 @@ barba.init({
 
                 let opacity = 0;
                 const fadeIn = () => {
-                    opacity += 0.05;
+                    opacity += 0.1;
                     data.next.container.style.opacity = opacity;
 
                     if (opacity < 1) {
