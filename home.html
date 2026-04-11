@@ -85,10 +85,10 @@
                     <div class="home-head">
                         <div class="home-head__left">
                             <div class="subtitle">total balance</div>
-                            <h3>$30.29</h3>
+                            <h3>$<span class="hide-text">30.29</span></h3>
                             <p>$1.00 <span>(+3.43%)</span> in 24 hours</p>
                         </div>
-                        <div class="home-head__right">
+                        <div class="home-head__right sort-select">
                             <button class="selected">1D</button>
                             <button>1w</button>
                             <button>1M</button>
@@ -103,119 +103,114 @@
                         <span>DEPOSIT</span>
                     </button>
                     <div class="home-tab">
-                        <div class="home-tab__head">
-                            <button class="active">BALANCES</button>
-                            <button>WATCH ONLY</button>
-                        </div>
-                        <div class="home-tab__body">
-                            <table class="asset-table">
-                                <thead>
-                                    <tr>
-                                        <td>Asset</td>
-                                        <td>
-                                            <a href="#">
-                                                <svg width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                                    <path d="M5.00211 3.98378L1.26098 0.163078C1.15821 0.0578742 1.02081 4.32216e-07 0.874309 4.3862e-07C0.727723 4.45027e-07 0.590406 0.0578742 0.487479 0.163078L0.159837 0.497869C0.0567477 0.602906 -2.29777e-07 0.743316 -2.23237e-07 0.892942C-2.16696e-07 1.04257 0.0567478 1.18281 0.159837 1.28793L4.61398 5.83709C4.71724 5.94262 4.8552 6.00041 5.00187 6C5.14919 6.00041 5.28699 5.9427 5.39033 5.83709L9.84016 1.29217C9.94325 1.18705 10 1.0468 10 0.897093C10 0.747467 9.94325 0.607224 9.84016 0.50202L9.51252 0.167312C9.29927 -0.0504846 8.95211 -0.0504846 8.73894 0.167312L5.00211 3.98378Z" fill="#96959D" />
-                                                </svg>
-                                                <span>Balance</span>
-                                            </a>
-                                        </td>
-                                        <td>Price</td>
-                                        <td>Change (24H)</td>
-                                        <td>Market Cap</td>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    <tr>
-                                        <td>
-                                            <div class="name">
-                                                <img src="./assets/images/bitcoint-circle.svg" alt="" class="main-img">
-                                                <div class="name-text">
-                                                    <h3>Bitcoin</h3>
-                                                    <p>
-                                                        <span>BTC</span>
-                                                        <img src="./assets/images/bitcoint-circle.svg" alt="">
-                                                    </p>
-                                                </div>
+                        <div class="home-tab__head">BALANCES</div>
+                        <table class="asset-table">
+                            <thead>
+                                <tr>
+                                    <td>Asset</td>
+                                    <td>
+                                        <a href="#">
+                                            <svg width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M5.00211 3.98378L1.26098 0.163078C1.15821 0.0578742 1.02081 4.32216e-07 0.874309 4.3862e-07C0.727723 4.45027e-07 0.590406 0.0578742 0.487479 0.163078L0.159837 0.497869C0.0567477 0.602906 -2.29777e-07 0.743316 -2.23237e-07 0.892942C-2.16696e-07 1.04257 0.0567478 1.18281 0.159837 1.28793L4.61398 5.83709C4.71724 5.94262 4.8552 6.00041 5.00187 6C5.14919 6.00041 5.28699 5.9427 5.39033 5.83709L9.84016 1.29217C9.94325 1.18705 10 1.0468 10 0.897093C10 0.747467 9.94325 0.607224 9.84016 0.50202L9.51252 0.167312C9.29927 -0.0504846 8.95211 -0.0504846 8.73894 0.167312L5.00211 3.98378Z" fill="#96959D" />
+                                            </svg>
+                                            <span>Balance</span>
+                                        </a>
+                                    </td>
+                                    <td>Price</td>
+                                    <td>Change (24H)</td>
+                                    <td>Market Cap</td>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="name">
+                                            <img src="./assets/images/bitcoint-circle.svg" alt="" class="main-img">
+                                            <div class="name-text">
+                                                <h3>Bitcoin</h3>
+                                                <p>
+                                                    <span>BTC</span>
+                                                    <img src="./assets/images/bitcoint-circle.svg" alt="">
+                                                </p>
                                             </div>
-                                        </td>
-                                        <td>
-                                            <div class="balance">
-                                                <span>$30.29</span>
-                                                0.00042857
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <div class="balance">
+                                            <span>$<span class="hide-text">30.29</span></span>
+                                            0.00042857
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <div class="price">$70.90K</div>
+                                    </td>
+                                    <td>
+                                        <div class="change">+3.67%</div>
+                                    </td>
+                                    <td>
+                                        <div class="market-cap">$1.41T</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="name">
+                                            <img src="./assets/images/bitcoint-circle.svg" alt="" class="main-img">
+                                            <div class="name-text">
+                                                <h3>Bitcoin</h3>
+                                                <p>
+                                                    <span>BTC</span>
+                                                    <img src="./assets/images/bitcoint-circle.svg" alt="">
+                                                </p>
                                             </div>
-                                        </td>
-                                        <td>
-                                            <div class="price">$70.90K</div>
-                                        </td>
-                                        <td>
-                                            <div class="change">+3.67%</div>
-                                        </td>
-                                        <td>
-                                            <div class="market-cap">$1.41T</div>
-                                        </td>
-                                    </tr>
-                                    <tr>
-                                        <td>
-                                            <div class="name">
-                                                <img src="./assets/images/bitcoint-circle.svg" alt="" class="main-img">
-                                                <div class="name-text">
-                                                    <h3>Bitcoin</h3>
-                                                    <p>
-                                                        <span>BTC</span>
-                                                        <img src="./assets/images/bitcoint-circle.svg" alt="">
-                                                    </p>
-                                                </div>
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <div class="balance">
+                                            <span>$<span class="hide-text">30.29</span></span>
+                                            0.00042857
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <div class="price">$70.90K</div>
+                                    </td>
+                                    <td>
+                                        <div class="change">+3.67%</div>
+                                    </td>
+                                    <td>
+                                        <div class="market-cap">$1.41T</div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="name">
+                                            <img src="./assets/images/bitcoint-circle.svg" alt="" class="main-img">
+                                            <div class="name-text">
+                                                <h3>Bitcoin</h3>
+                                                <p>
+                                                    <span>BTC</span>
+                                                    <img src="./assets/images/bitcoint-circle.svg" alt="">
+                                                </p>
                                             </div>
-                                        </td>
-                                        <td>
-                                            <div class="balance">
-                                                <span>$30.29</span>
-                                                0.00042857
-                                            </div>
-                                        </td>
-                                        <td>
-                                            <div class="price">$70.90K</div>
-                                        </td>
-                                        <td>
-                                            <div class="change">+3.67%</div>
-                                        </td>
-                                        <td>
-                                            <div class="market-cap">$1.41T</div>
-                                        </td>
-                                    </tr>
-                                    <tr>
-                                        <td>
-                                            <div class="name">
-                                                <img src="./assets/images/bitcoint-circle.svg" alt="" class="main-img">
-                                                <div class="name-text">
-                                                    <h3>Bitcoin</h3>
-                                                    <p>
-                                                        <span>BTC</span>
-                                                        <img src="./assets/images/bitcoint-circle.svg" alt="">
-                                                    </p>
-                                                </div>
-                                            </div>
-                                        </td>
-                                        <td>
-                                            <div class="balance">
-                                                <span>$30.29</span>
-                                                0.00042857
-                                            </div>
-                                        </td>
-                                        <td>
-                                            <div class="price">$70.90K</div>
-                                        </td>
-                                        <td>
-                                            <div class="change">+3.67%</div>
-                                        </td>
-                                        <td>
-                                            <div class="market-cap">$1.41T</div>
-                                        </td>
-                                    </tr>
-                                </tbody>
-                            </table>
-                        </div>
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <div class="balance">
+                                            <span>$<span class="hide-text">30.29</span></span>
+                                            0.00042857
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <div class="price">$70.90K</div>
+                                    </td>
+                                    <td>
+                                        <div class="change">+3.67%</div>
+                                    </td>
+                                    <td>
+                                        <div class="market-cap">$1.41T</div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
                     </div>
                     <div class="home-foot">
                         <div class="home-foot__left">
@@ -281,7 +276,7 @@
                 <ul class="crypto-list">
                     <li class="crypto-list__item">
                         <div class="crypto-list__item-left">
-                            <img src="./assets/images/bitcoint-circle.svg" alt="" class="main-img">
+                            <img src="./assets/images/crypto-logo-1.svg" alt="" class="main-img">
                             <div class="crypto-list__item-name">
                                 <b>Bitcoin</b>
                                 BTC
@@ -291,210 +286,290 @@
                     </li>
                     <li class="crypto-list__item">
                         <div class="crypto-list__item-left">
-                            <img src="./assets/images/bitcoint-circle.svg" alt="" class="main-img">
+                            <img src="./assets/images/crypto-logo-2.svg" alt="" class="main-img">
                             <div class="crypto-list__item-name">
-                                <b>Bitcoin</b>
-                                BTC
+                                <b>Ethereum</b>
+                                ETH
                             </div>
                         </div>
                         <span>Receive</span>
                     </li>
                     <li class="crypto-list__item">
                         <div class="crypto-list__item-left">
-                            <img src="./assets/images/bitcoint-circle.svg" alt="" class="main-img">
+                            <img src="./assets/images/crypto-logo-3.svg" alt="" class="main-img">
                             <div class="crypto-list__item-name">
-                                <b>Bitcoin</b>
-                                BTC
+                                <b>Tether</b>
+                                USDT
                             </div>
                         </div>
                         <span>Receive</span>
                     </li>
                     <li class="crypto-list__item">
                         <div class="crypto-list__item-left">
-                            <img src="./assets/images/bitcoint-circle.svg" alt="" class="main-img">
+                            <img src="./assets/images/crypto-logo-4.svg" alt="" class="main-img">
                             <div class="crypto-list__item-name">
-                                <b>Bitcoin</b>
-                                BTC
+                                <b>BNB</b>
+                                BNB
                             </div>
                         </div>
                         <span>Receive</span>
                     </li>
                     <li class="crypto-list__item">
                         <div class="crypto-list__item-left">
-                            <img src="./assets/images/bitcoint-circle.svg" alt="" class="main-img">
+                            <img src="./assets/images/crypto-logo-5.svg" alt="" class="main-img">
                             <div class="crypto-list__item-name">
-                                <b>Bitcoin</b>
-                                BTC
+                                <b>XRP</b>
+                                XRP
                             </div>
                         </div>
                         <span>Receive</span>
                     </li>
                     <li class="crypto-list__item">
                         <div class="crypto-list__item-left">
-                            <img src="./assets/images/bitcoint-circle.svg" alt="" class="main-img">
+                            <img src="./assets/images/crypto-logo-6.svg" alt="" class="main-img">
                             <div class="crypto-list__item-name">
-                                <b>Bitcoin</b>
-                                BTC
+                                <b>USDC</b>
+                                USDC
                             </div>
                         </div>
                         <span>Receive</span>
                     </li>
                     <li class="crypto-list__item">
                         <div class="crypto-list__item-left">
-                            <img src="./assets/images/bitcoint-circle.svg" alt="" class="main-img">
+                            <img src="./assets/images/crypto-logo-7.svg" alt="" class="main-img">
                             <div class="crypto-list__item-name">
-                                <b>Bitcoin</b>
-                                BTC
+                                <b>Solana</b>
+                                SOL
                             </div>
                         </div>
                         <span>Receive</span>
                     </li>
                     <li class="crypto-list__item">
                         <div class="crypto-list__item-left">
-                            <img src="./assets/images/bitcoint-circle.svg" alt="" class="main-img">
+                            <img src="./assets/images/crypto-logo-8.svg" alt="" class="main-img">
                             <div class="crypto-list__item-name">
-                                <b>Bitcoin</b>
-                                BTC
+                                <b>TRON</b>
+                                TRX
                             </div>
                         </div>
                         <span>Receive</span>
                     </li>
                     <li class="crypto-list__item">
                         <div class="crypto-list__item-left">
-                            <img src="./assets/images/bitcoint-circle.svg" alt="" class="main-img">
+                            <img src="./assets/images/crypto-logo-9.svg" alt="" class="main-img">
                             <div class="crypto-list__item-name">
-                                <b>Bitcoin</b>
-                                BTC
+                                <b>Lido Staked Ether</b>
+                                STETH
                             </div>
                         </div>
                         <span>Receive</span>
                     </li>
                     <li class="crypto-list__item">
                         <div class="crypto-list__item-left">
-                            <img src="./assets/images/bitcoint-circle.svg" alt="" class="main-img">
+                            <img src="./assets/images/crypto-logo-10.svg" alt="" class="main-img">
                             <div class="crypto-list__item-name">
-                                <b>Bitcoin</b>
-                                BTC
+                                <b>Figure Heloc</b>
+                                FIGR_HELOC
                             </div>
                         </div>
                         <span>Receive</span>
                     </li>
                     <li class="crypto-list__item">
                         <div class="crypto-list__item-left">
-                            <img src="./assets/images/bitcoint-circle.svg" alt="" class="main-img">
+                            <img src="./assets/images/crypto-logo-11.svg" alt="" class="main-img">
                             <div class="crypto-list__item-name">
-                                <b>Bitcoin</b>
-                                BTC
+                                <b>Dogecoin</b>
+                                DOGE
                             </div>
                         </div>
                         <span>Receive</span>
                     </li>
                     <li class="crypto-list__item">
                         <div class="crypto-list__item-left">
-                            <img src="./assets/images/bitcoint-circle.svg" alt="" class="main-img">
+                            <img src="./assets/images/crypto-logo-12.svg" alt="" class="main-img">
                             <div class="crypto-list__item-name">
-                                <b>Bitcoin</b>
-                                BTC
+                                <b>USDS</b>
+                                USDS
                             </div>
                         </div>
                         <span>Receive</span>
                     </li>
                     <li class="crypto-list__item">
                         <div class="crypto-list__item-left">
-                            <img src="./assets/images/bitcoint-circle.svg" alt="" class="main-img">
+                            <img src="./assets/images/crypto-logo-13.svg" alt="" class="main-img">
                             <div class="crypto-list__item-name">
-                                <b>Bitcoin</b>
-                                BTC
+                                <b>WhiteBIT Coin</b>
+                                WBT
                             </div>
                         </div>
                         <span>Receive</span>
                     </li>
                     <li class="crypto-list__item">
                         <div class="crypto-list__item-left">
-                            <img src="./assets/images/bitcoint-circle.svg" alt="" class="main-img">
+                            <img src="./assets/images/crypto-logo-14.svg" alt="" class="main-img">
                             <div class="crypto-list__item-name">
-                                <b>Bitcoin</b>
-                                BTC
+                                <b>Cardano</b>
+                                ADA
                             </div>
                         </div>
                         <span>Receive</span>
                     </li>
                     <li class="crypto-list__item">
                         <div class="crypto-list__item-left">
-                            <img src="./assets/images/bitcoint-circle.svg" alt="" class="main-img">
+                            <img src="./assets/images/crypto-logo-15.svg" alt="" class="main-img">
                             <div class="crypto-list__item-name">
-                                <b>Bitcoin</b>
-                                BTC
+                                <b>Bitcoin Cash</b>
+                                BCH
                             </div>
                         </div>
                         <span>Receive</span>
                     </li>
                     <li class="crypto-list__item">
                         <div class="crypto-list__item-left">
-                            <img src="./assets/images/bitcoint-circle.svg" alt="" class="main-img">
+                            <img src="./assets/images/crypto-logo-16.svg" alt="" class="main-img">
                             <div class="crypto-list__item-name">
-                                <b>Bitcoin</b>
-                                BTC
+                                <b>Hyperliquid</b>
+                                HYPE
                             </div>
                         </div>
                         <span>Receive</span>
                     </li>
                     <li class="crypto-list__item">
                         <div class="crypto-list__item-left">
-                            <img src="./assets/images/bitcoint-circle.svg" alt="" class="main-img">
+                            <img src="./assets/images/crypto-logo-17.svg" alt="" class="main-img">
                             <div class="crypto-list__item-name">
-                                <b>Bitcoin</b>
-                                BTC
+                                <b>Binance Bridged US...</b>
+                                BSC-USD
                             </div>
                         </div>
                         <span>Receive</span>
                     </li>
                     <li class="crypto-list__item">
                         <div class="crypto-list__item-left">
-                            <img src="./assets/images/bitcoint-circle.svg" alt="" class="main-img">
+                            <img src="./assets/images/crypto-logo-18.svg" alt="" class="main-img">
                             <div class="crypto-list__item-name">
-                                <b>Bitcoin</b>
-                                BTC
+                                <b>Wrapped stETH</b>
+                                WSTETH
                             </div>
                         </div>
                         <span>Receive</span>
                     </li>
                     <li class="crypto-list__item">
                         <div class="crypto-list__item-left">
-                            <img src="./assets/images/bitcoint-circle.svg" alt="" class="main-img">
+                            <img src="./assets/images/crypto-logo-19.svg" alt="" class="main-img">
                             <div class="crypto-list__item-name">
-                                <b>Bitcoin</b>
-                                BTC
+                                <b>LEO Token</b>
+                                WSTETH
                             </div>
                         </div>
                         <span>Receive</span>
                     </li>
                     <li class="crypto-list__item">
                         <div class="crypto-list__item-left">
-                            <img src="./assets/images/bitcoint-circle.svg" alt="" class="main-img">
+                            <img src="./assets/images/crypto-logo-20.svg" alt="" class="main-img">
                             <div class="crypto-list__item-name">
-                                <b>Bitcoin</b>
-                                BTC
+                                <b>Wrapped Bitcoin</b>
+                                WBTC
                             </div>
                         </div>
                         <span>Receive</span>
                     </li>
                     <li class="crypto-list__item">
                         <div class="crypto-list__item-left">
-                            <img src="./assets/images/bitcoint-circle.svg" alt="" class="main-img">
+                            <img src="./assets/images/crypto-logo-21.svg" alt="" class="main-img">
                             <div class="crypto-list__item-name">
-                                <b>Bitcoin</b>
-                                BTC
+                                <b>Wrapped Beacon E...</b>
+                                WBETH
                             </div>
                         </div>
                         <span>Receive</span>
                     </li>
                     <li class="crypto-list__item">
                         <div class="crypto-list__item-left">
-                            <img src="./assets/images/bitcoint-circle.svg" alt="" class="main-img">
+                            <img src="./assets/images/crypto-logo-22.svg" alt="" class="main-img">
                             <div class="crypto-list__item-name">
-                                <b>Bitcoin</b>
-                                BTC
+                                <b>Aave v3 WETH</b>
+                                AWETH
+                            </div>
+                        </div>
+                        <span>Receive</span>
+                    </li>
+                    <li class="crypto-list__item">
+                        <div class="crypto-list__item-left">
+                            <img src="./assets/images/crypto-logo-23.svg" alt="" class="main-img">
+                            <div class="crypto-list__item-name">
+                                <b>sUSDS</b>
+                                SUSDS
+                            </div>
+                        </div>
+                        <span>Receive</span>
+                    </li>
+                    <li class="crypto-list__item">
+                        <div class="crypto-list__item-left">
+                            <img src="./assets/images/crypto-logo-24.svg" alt="" class="main-img">
+                            <div class="crypto-list__item-name">
+                                <b>Chainlink</b>
+                                LINK
+                            </div>
+                        </div>
+                        <span>Receive</span>
+                    </li>
+                    <li class="crypto-list__item">
+                        <div class="crypto-list__item-left">
+                            <img src="./assets/images/crypto-logo-25.svg" alt="" class="main-img">
+                            <div class="crypto-list__item-name">
+                                <b>Monero</b>
+                                XMR
+                            </div>
+                        </div>
+                        <span>Receive</span>
+                    </li>
+                    <li class="crypto-list__item">
+                        <div class="crypto-list__item-left">
+                            <img src="./assets/images/crypto-logo-26.svg" alt="" class="main-img">
+                            <div class="crypto-list__item-name">
+                                <b>Coinbase Wrapped...</b>
+                                CBBTC
+                            </div>
+                        </div>
+                        <span>Receive</span>
+                    </li>
+                    <li class="crypto-list__item">
+                        <div class="crypto-list__item-left">
+                            <img src="./assets/images/crypto-logo-27.svg" alt="" class="main-img">
+                            <div class="crypto-list__item-name">
+                                <b>Wrapped eETH</b>
+                                CBBTC
+                            </div>
+                        </div>
+                        <span>Receive</span>
+                    </li>
+                    <li class="crypto-list__item">
+                        <div class="crypto-list__item-left">
+                            <img src="./assets/images/crypto-logo-28.svg" alt="" class="main-img">
+                            <div class="crypto-list__item-name">
+                                <b>Ethena USDe</b>
+                                CBBTC
+                            </div>
+                        </div>
+                        <span>Receive</span>
+                    </li>
+                    <li class="crypto-list__item">
+                        <div class="crypto-list__item-left">
+                            <img src="./assets/images/crypto-logo-29.svg" alt="" class="main-img">
+                            <div class="crypto-list__item-name">
+                                <b>Stellar</b>
+                                XLM
+                            </div>
+                        </div>
+                        <span>Receive</span>
+                    </li>
+                    <li class="crypto-list__item">
+                        <div class="crypto-list__item-left">
+                            <img src="./assets/images/crypto-logo-30.svg" alt="" class="main-img">
+                            <div class="crypto-list__item-name">
+                                <b>Canton Network</b>
+                                XLM
                             </div>
                         </div>
                         <span>Receive</span>

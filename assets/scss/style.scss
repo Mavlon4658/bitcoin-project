@@ -40,7 +40,7 @@ button, input, textarea, li, div {
         cursor: pointer;
         
         &:hover {
-            background: rgb(255, 166, 32);
+            // background: rgb(255, 166, 32);
             // background: transparent;
             // color: #f90;
         }
@@ -114,6 +114,16 @@ button, input, textarea, li, div {
 
                 img {
                     filter: brightness(0) invert(1)
+                }
+            }
+
+            &:active {
+                background: #e8d9d9;
+                border-color: #decdcd;
+                color: #9d6b6b;
+
+                img {
+                    filter: inherit;
                 }
             }
         }

@@ -136,3 +136,76 @@ if (depositModal) {
         depositModal.classList.remove('active');
     }
 }
+
+const prevBtns = document.querySelectorAll('.to-prev');
+if (prevBtns.length) {
+    prevBtns.forEach(btn => {
+        btn.onclick = e => {
+            e.preventDefault();
+            window.history.back();
+        }
+    })
+}
+
+const sortSelects = document.querySelectorAll('.sort-select');
+if (sortSelects.length) {
+    sortSelects.forEach(el => {
+        const btns = el.querySelectorAll('button');
+        btns.forEach(btn => {
+            btn.onclick = () => {
+                btns.forEach(a => {
+                    if (btn == a) {
+                        a.classList.add('selected');
+                    } else {
+                        a.classList.remove('selected');
+                    }
+                })
+            }
+        })
+    })
+}
+
+const copyBtns = document.querySelectorAll('.copy-el');
+if (copyBtns.length) {
+    copyBtns.forEach(el => {
+        const btn = el.querySelector('button');
+        btn.onclick = () => {
+            el.classList.add('active');
+            setTimeout(() => {
+                el.classList.remove('active');
+            }, 4000);
+        }
+    })
+}
+
+let hideBalance = localStorage.getItem('hide-balance');
+const textLists = document.querySelectorAll('.hide-text');
+const balanceInp = document.querySelector('#balanceInp');
+
+if (!hideBalance) {
+    localStorage.setItem('hide-balance', 'show');
+    hideBalance = 'show'
+}
+
+if (balanceInp) {
+    if (hideBalance == 'hide') {
+        balanceInp.click();
+    }
+
+    balanceInp.oninput = () => {
+        if (balanceInp.checked) {
+            localStorage.setItem('hide-balance', 'hide');
+        } else {
+            localStorage.setItem('hide-balance', 'show')
+        }
+    }
+}
+
+
+if (textLists.length) {
+    if (hideBalance == 'hide') {
+        textLists.forEach(text => {
+            text.textContent = '*.**';
+        })
+    }
+}

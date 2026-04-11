@@ -195,7 +195,7 @@
                 color: #fff;
                 transition: .2s ease-in-out all;
 
-                &:hover, &.active {
+                &.selected {
                     background: #e2e0e5;
                     color: #7F7F7F;
                 }
